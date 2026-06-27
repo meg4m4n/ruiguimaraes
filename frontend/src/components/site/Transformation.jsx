@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from "react";
 import { motion, useMotionValue, AnimatePresence } from "framer-motion";
-import { AlertTriangle, FileWarning, Activity, CheckCircle2, TrendingUp, Sparkles, MoveHorizontal } from "lucide-react";
+import { AlertTriangle, FileWarning, CheckCircle2, TrendingUp, Sparkles, MoveHorizontal, Gauge, Zap } from "lucide-react";
 import { SectionHeading } from "./Section";
 import { useLang } from "../../i18n";
 
@@ -28,6 +28,24 @@ export const Transformation = () => {
 
   const isAI = progress > 0.5;
   const metrics = isAI ? tr.after : tr.before;
+  const p = progress;
+  const lerp = (a, b) => a + (b - a) * p;
+  const clamp01 = (v) => Math.min(1, Math.max(0, v));
+  // red (239,68,68) -> flame (255,106,0)
+  const mix = (a, b) => Math.round(lerp(a, b));
+  const accent = `rgb(${mix(239, 255)},${mix(68, 106)},${mix(68, 0)})`;
+  const dashOpacity = clamp01((p - 0.2) / 0.7);
+
+  const items = [
+    { cx: 12, cy: 16, r: -6, oy: 19, txt: "Order #4471 — missing data", done: "Order #4471 — validated" },
+    { cx: 47, cy: 24, r: 5, oy: 34, txt: "Stock mismatch — warehouse B", done: "Stock synced — warehouse B" },
+    { cx: 22, cy: 54, r: -3, oy: 49, txt: "Email thread: 38 replies", done: "Auto-summarised & assigned" },
+    { cx: 58, cy: 60, r: 7, oy: 64, txt: "Schedule conflict — OR3", done: "OR3 re-scheduled by AI" },
+    { cx: 70, cy: 34, r: -8, oy: 79, txt: "Spreadsheet v17_final_FINAL", done: "Single source of truth" },
+  ];
+
+  const speed = (1 + 11 * p).toFixed(p < 0.05 ? 0 : 1);
+  const order = Math.round(p * 100);
 
   return (
     <section className="relative py-24 md:py-36 bg-ink-surface/40" data-testid="transformation-section">
@@ -36,66 +54,83 @@ export const Transformation = () => {
 
         <div className="mt-14 rounded-3xl border border-white/10 bg-ink p-5 md:p-8">
           {/* viewport */}
-          <div className="relative h-[320px] md:h-[360px] overflow-hidden rounded-2xl border border-white/10 bg-[#0a0a0c]">
-            {/* chaos layer */}
-            <motion.div className="absolute inset-0 p-6" animate={{ opacity: 1 - progress, filter: `blur(${progress * 6}px)` }}>
-              <div className="flex items-center gap-2 text-red-400/80 text-xs font-mono mb-4">
-                <AlertTriangle size={14} /> SYSTEM: REACTIVE / MANUAL
-              </div>
-              {[
-                { r: -6, l: "12%", t: "8%", icon: FileWarning, txt: "Order #4471 — missing data" },
-                { r: 5, l: "48%", t: "20%", icon: AlertTriangle, txt: "Stock mismatch warehouse B" },
-                { r: -3, l: "20%", t: "48%", icon: FileWarning, txt: "Email thread: 38 replies" },
-                { r: 7, l: "55%", t: "55%", icon: AlertTriangle, txt: "Schedule conflict — OR3" },
-                { r: -8, l: "70%", t: "30%", icon: FileWarning, txt: "Spreadsheet v17_final_FINAL" },
-              ].map((n, i) => {
-                const Icon = n.icon;
-                return (
-                  <motion.div
-                    key={i}
-                    className="absolute w-44 rounded-lg border border-red-500/20 bg-red-500/5 px-3 py-2"
-                    style={{ left: n.l, top: n.t, rotate: n.r }}
-                    animate={{ y: [0, -4, 0] }}
-                    transition={{ repeat: Infinity, duration: 2 + i * 0.3 }}
-                  >
-                    <div className="flex items-center gap-2 text-red-300/80 text-[11px]">
-                      <Icon size={12} /> <span className="truncate">{n.txt}</span>
-                    </div>
-                  </motion.div>
-                );
-              })}
-            </motion.div>
+          <div className="relative h-[360px] md:h-[400px] overflow-hidden rounded-2xl border border-white/10 bg-[#0a0a0c]">
+            {/* status bar */}
+            <div className="absolute top-0 inset-x-0 z-20 flex items-center px-5 py-3 text-xs font-mono border-b border-white/5 bg-[#0a0a0c]/80">
+              <span className="flex items-center gap-2" style={{ opacity: 1 - p }}>
+                <AlertTriangle size={14} className="text-red-400" />
+                <span className="text-red-400/90">SYSTEM: REACTIVE / MANUAL</span>
+              </span>
+              <span className="absolute left-5 flex items-center gap-2" style={{ opacity: p }}>
+                <Sparkles size={14} className="text-flame" />
+                <span className="text-flame">SYSTEM: AI-POWERED / PROACTIVE</span>
+              </span>
+            </div>
 
-            {/* AI layer */}
-            <motion.div className="absolute inset-0 p-6" style={{ pointerEvents: isAI ? "auto" : "none" }} animate={{ opacity: progress }}>
-              <div className="flex items-center gap-2 text-flame text-xs font-mono mb-4">
-                <Sparkles size={14} /> SYSTEM: AI-POWERED / PROACTIVE
-              </div>
-              <div className="grid grid-cols-3 gap-3 h-[calc(100%-2rem)]">
-                <div className="col-span-2 rounded-lg border border-white/10 bg-white/[0.03] p-4">
-                  <div className="flex items-center justify-between text-xs text-white/40 mb-3">
-                    <span>Operations throughput</span><span className="text-flame flex items-center gap-1"><TrendingUp size={12} /> live</span>
-                  </div>
-                  <div className="flex items-end gap-2 h-24">
-                    {[0.5, 0.65, 0.55, 0.8, 0.7, 0.92, 0.85, 1].map((v, i) => (
-                      <motion.div key={i} className="flex-1 rounded-sm bg-gradient-to-t from-flame/40 to-flame"
-                        initial={{ height: 0 }} animate={{ height: isAI ? `${v * 100}%` : 0 }} transition={{ delay: i * 0.05, duration: 0.5 }} />
-                    ))}
-                  </div>
+            {/* morphing cards: scattered chaos -> aligned, resolved list */}
+            {items.map((n, i) => {
+              const left = lerp(n.cx, 4);
+              const top = lerp(n.cy, n.oy);
+              const rot = n.r * (1 - p);
+              const resolved = p > 0.5;
+              return (
+                <motion.div
+                  key={i}
+                  className="absolute z-10 flex items-center gap-2 rounded-lg px-3 py-2 w-[210px] backdrop-blur-sm"
+                  style={{
+                    left: `${left}%`,
+                    top: `${top}%`,
+                    rotate: `${rot}deg`,
+                    borderWidth: 1,
+                    borderStyle: "solid",
+                    borderColor: accent.replace("rgb", "rgba").replace(")", ",0.35)"),
+                    backgroundColor: accent.replace("rgb", "rgba").replace(")", ",0.07)"),
+                  }}
+                  animate={p < 0.12 ? { y: [0, -4, 0] } : { y: 0 }}
+                  transition={p < 0.12 ? { repeat: Infinity, duration: 2 + i * 0.3 } : { duration: 0.3 }}
+                >
+                  {resolved ? <CheckCircle2 size={13} style={{ color: accent }} className="shrink-0" />
+                    : (i % 2 ? <AlertTriangle size={13} style={{ color: accent }} className="shrink-0" />
+                      : <FileWarning size={13} style={{ color: accent }} className="shrink-0" />)}
+                  <span className="truncate text-[11px]" style={{ color: resolved ? "rgba(255,255,255,0.8)" : "rgba(255,180,180,0.85)" }}>
+                    {resolved ? n.done : n.txt}
+                  </span>
+                </motion.div>
+              );
+            })}
+
+            {/* AI dashboard emerging on the right */}
+            <div
+              className="absolute right-4 top-16 bottom-4 w-[42%] hidden sm:flex flex-col gap-3"
+              style={{ opacity: dashOpacity, transform: `translateX(${(1 - dashOpacity) * 24}px)` }}
+            >
+              <div className="grid grid-cols-2 gap-3">
+                <div className="rounded-xl border border-flame/20 bg-flame/[0.06] p-3">
+                  <div className="flex items-center gap-1.5 text-[10px] uppercase tracking-wide text-white/40"><Zap size={11} className="text-flame" /> Operating speed</div>
+                  <div className="mt-1 font-heading text-2xl font-bold text-flame tabular-nums">{speed}x</div>
                 </div>
-                <div className="space-y-3">
-                  {[Activity, CheckCircle2, Sparkles].map((Ic, i) => (
-                    <div key={i} className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2.5 text-[11px] text-white/70">
-                      <Ic size={13} className="text-flame" /> {["Anomaly auto-resolved", "All orders validated", "AI suggested re-route"][i]}
+                <div className="rounded-xl border border-white/10 bg-white/[0.03] p-3">
+                  <div className="flex items-center gap-1.5 text-[10px] uppercase tracking-wide text-white/40"><Gauge size={11} className="text-flame" /> Order</div>
+                  <div className="mt-1 font-heading text-2xl font-bold text-white tabular-nums">{order}%</div>
+                </div>
+              </div>
+              <div className="flex-1 rounded-xl border border-white/10 bg-white/[0.03] p-3 flex flex-col">
+                <div className="flex items-center justify-between text-[10px] text-white/40 mb-2">
+                  <span>Throughput</span>
+                  <span className="flex items-center gap-1 text-flame"><TrendingUp size={11} /> live</span>
+                </div>
+                <div className="flex items-end gap-1.5 flex-1">
+                  {[0.45, 0.6, 0.5, 0.78, 0.66, 0.9, 0.82, 1].map((v, i) => (
+                    <div key={i} className="flex-1 rounded-sm bg-gradient-to-t from-flame/40 to-flame self-stretch flex items-end">
+                      <div className="w-full rounded-sm bg-gradient-to-t from-flame/40 to-flame transition-[height] duration-200" style={{ height: `${v * 100 * clamp01((p - 0.15) / 0.85)}%` }} />
                     </div>
                   ))}
                 </div>
               </div>
-            </motion.div>
+            </div>
 
-            {/* divider line */}
-            <motion.div className="absolute top-0 bottom-0 w-px bg-flame/60 shadow-[0_0_12px_2px_rgba(255,106,0,0.5)] pointer-events-none"
-              style={{ left: `${progress * 100}%` }} />
+            {/* progress glow sweeping with the drag */}
+            <div className="absolute top-12 bottom-0 w-24 pointer-events-none -translate-x-1/2" style={{ left: `${p * 100}%`, background: "radial-gradient(ellipse at center, rgba(255,106,0,0.18), transparent 70%)" }} />
           </div>
 
           {/* slider track */}
