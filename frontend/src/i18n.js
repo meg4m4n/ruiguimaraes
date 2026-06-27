@@ -375,7 +375,7 @@ export const translations = {
 
 export const CONTACT = {
   email: "me@ruiguimaraes.dev",
-  linkedin: "https://www.linkedin.com/in/ruiguimaraes",
+  linkedin: "https://www.linkedin.com/in/rui-guimar%C3%A3es-5784ba88/",
   github: "https://github.com/ruiguimaraes",
   domain: "ruiguimaraes.dev",
 };
