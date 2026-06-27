@@ -179,6 +179,7 @@ export const translations = {
       line2: "If you're looking for someone who will rethink your business from the ground up, let's talk.",
       cta: "Book a Discovery Call",
       email: "Or email me directly",
+      waMsg: "Hi Rui, I'd like to talk about a project.",
     },
     footer: {
       tagline: "AI business consultant. I rethink how companies operate.",
@@ -364,6 +365,7 @@ export const translations = {
       line2: "Se procuras alguém que vai repensar o teu negócio de raiz, vamos falar.",
       cta: "Marcar uma Discovery Call",
       email: "Ou envia-me um email direto",
+      waMsg: "Olá Rui, gostava de falar sobre um projeto.",
     },
     footer: {
       tagline: "Consultor de negócio com IA. Repenso como as empresas operam.",
@@ -377,6 +379,7 @@ export const CONTACT = {
   email: "me@ruiguimaraes.dev",
   linkedin: "https://www.linkedin.com/in/rui-guimar%C3%A3es-5784ba88/",
   github: "https://github.com/ruiguimaraes",
+  whatsapp: "https://wa.me/351915195192",
   domain: "ruiguimaraes.dev",
 };
 

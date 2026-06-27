@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Mail, ArrowUpRight } from "lucide-react";
+import { Mail, MessageCircle, ArrowUpRight } from "lucide-react";
 import { Reveal, RevealWords, Magnetic } from "../../lib/ui-motion";
 import { NeuralBackground } from "./NeuralBackground";
 import { useLang, CONTACT } from "../../i18n";
@@ -9,6 +9,7 @@ export const Contact = () => {
   const { t } = useLang();
   const c = t.contact;
   const mailto = `mailto:${CONTACT.email}?subject=${encodeURIComponent("Discovery Call — ruiguimaraes.dev")}`;
+  const whatsapp = `${CONTACT.whatsapp}?text=${encodeURIComponent(c.waMsg)}`;
 
   return (
     <section id="contact" className="relative py-28 md:py-40 overflow-hidden" data-testid="contact-section">
@@ -39,11 +40,14 @@ export const Contact = () => {
           <div className="mt-12 flex flex-col items-center gap-5">
             <Magnetic strength={0.4}>
               <a
-                href={mailto}
+                href={whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
                 data-cursor="hover"
                 data-testid="contact-cta"
                 className="group inline-flex items-center gap-3 rounded-full bg-flame px-9 py-4 text-lg font-semibold text-black hover:bg-flame-soft transition-colors glow-flame"
               >
+                <MessageCircle size={20} />
                 {c.cta}
                 <ArrowUpRight size={20} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
