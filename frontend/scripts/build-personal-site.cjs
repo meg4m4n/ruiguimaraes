@@ -1,0 +1,11 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.join(__dirname, '..');
+const source = path.join(root, 'personal-site');
+const out = path.join(root, 'build');
+const files = ['index.html', 'style.css', 'app.js', 'favicon.svg', 'portrait.jpg'];
+for (const name of files) fs.accessSync(path.join(source, name), fs.constants.R_OK);
+fs.rmSync(out, { recursive: true, force: true });
+fs.mkdirSync(out, { recursive: true });
+for (const name of files) fs.copyFileSync(path.join(source, name), path.join(out, name));
+console.log('Personal site built successfully:', out);

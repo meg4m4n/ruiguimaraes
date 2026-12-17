@@ -63,7 +63,7 @@
   },
   "scripts": {
     "start": "craco start",
-    "build": "craco build",
+    "build": "node scripts/build-personal-site.cjs",
     "test": "craco test"
   },
   "browserslist": {

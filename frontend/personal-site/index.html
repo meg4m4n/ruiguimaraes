@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e9ede8">
+<meta name="description" content="Rui Guimarães. Da informática à indústria têxtil, à gestão e ao desenvolvimento de empresas e tecnologia.">
+<title>Rui Guimarães — Percurso, empresas e projetos</title>
+<link rel="canonical" href="https://ruiguimaraes.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rui Guimarães — Percurso, empresas e projetos">
+<meta property="og:description" content="Da informática à indústria, à gestão e à criação de empresas.">
+<meta property="og:url" content="https://ruiguimaraes.dev/">
+<meta property="og:image" content="https://ruiguimaraes.dev/portrait.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar para o conteúdo</a>
+<header class="header">
+  <div class="shell header-inner">
+    <a class="wordmark" href="#inicio">rui<span>guimarães</span><span class="dot">.</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#percurso" data-i="navStory">Percurso</a><a href="#empresas" data-i="navBusiness">Empresas</a><a href="#informatica" data-i="navTech">Informática</a><a href="#projetos" data-i="navProjects">Projetos</a><a href="#sobre" data-i="navPersonal">Sobre mim</a><a href="#contacto" data-i="navContact">Contacto</a>
+    </nav>
+    <div class="languages" aria-label="Language"><button type="button" data-lang="pt" aria-pressed="true">PT</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+  </div>
+</header>
+<main id="main">
+<section class="hero shell" id="inicio">
+  <div class="hero-top"><p data-i="location">Natural da Trofa, Portugal</p><p data-i="role">CEO, sócio e empreendedor</p></div>
+  <div class="hero-identity">
+    <h1>Rui <br>Guimarães<span>.</span></h1>
+    <figure class="portrait"><img src="portrait.jpg" alt="Rui Guimarães" width="700" height="700" fetchpriority="high"></figure>
+  </div>
+  <div class="hero-bottom">
+    <p class="hero-aside" data-i="greeting">Olá, sou o Rui.<br>Bem-vindo ao meu canto da internet.</p>
+    <div><p class="hero-statement" data-i="statement">Da informática à indústria. Da indústria à criação de empresas.</p><p class="lead" data-i="intro">O meu percurso nunca se resumiu a uma única área. Comecei na informática, passei pela distribuição, pelo design e pelo desenvolvimento de produto têxtil e cheguei à gestão de uma empresa industrial. Hoje, cruzo estes mundos quase todos os dias.</p><a class="text-link" href="#percurso" data-i="readStory">Conhecer o meu percurso</a></div>
+  </div>
+</section>
+<section class="intro-band"><div class="shell band-grid"><h2 data-i="currentTitle">Atualmente</h2><div class="current"><a href="#lomartex" class="current-name">Lomartex</a><span data-i="currentLtx">CEO e sócio</span></div><div class="current"><a href="#fogmo" class="current-name">FOGMO</a><span data-i="currentFog">Fundador</span></div><p class="band-note" data-i="currentNote">Indústria, tecnologia e projetos entre Portugal e o Canadá.</p></div></section>
+<section class="shell section story" id="percurso">
+  <div class="section-side"><h2 data-i="storyTitle">O meu percurso</h2><p data-i="storySide">De onde venho e como cheguei aqui.</p></div>
+  <div class="section-main">
+    <p class="first-paragraph" data-i="storyIntro">Nasci na Trofa, em 1990. Aos 16 anos comecei a aventurar-me no empreendedorismo, na informática. Daí vieram a distribuição, o comércio, o design e, mais tarde, a indústria têxtil. Sempre me interessou tanto a parte técnica como o negócio por detrás dela.</p>
+    <div id="timeline" class="timeline"></div>
+    <p class="story-outro" data-i="storyOutro">A ligação entre estas etapas continua presente no meu trabalho. Na indústria aprendi, por exemplo, que a qualidade de uma peça não se resume ao seu aspeto: importa perceber como se comporta ao longo do tempo, depois de várias utilizações e lavagens. É essa atenção ao que nem sempre se vê que procuro trazer também à gestão e à tecnologia.</p>
+  </div>
+</section>
+<section class="shell section enterprises" id="empresas">
+  <div class="section-side"><h2 data-i="businessTitle">Empresas e marcas</h2><p data-i="businessSide">As empresas em que participo e os projetos de marca que estou a desenvolver.</p></div>
+  <div class="section-main">
+    <div id="companies" class="companies"></div>
+    <h3 class="subheading" data-i="brandsTitle">Marcas em desenvolvimento</h3>
+    <div id="brands" class="brands"></div>
+  </div>
+</section>
+<section class="technology" id="informatica">
+  <div class="shell section tech-grid"><div class="section-side"><h2 data-i="techTitle">O lado informático</h2><p data-i="techSide">Uma área que faz parte de mim, mesmo quando estou no chão de fábrica.</p></div>
+  <div class="section-main"><p class="first-paragraph" data-i="techIntro">A tecnologia permite-me testar ideias sem esperar que alguém as concretize por mim. Desenvolvo aplicações para resolver problemas que conheço de perto: produção, stocks, pagamentos, acesso a informação e coordenação de equipas.</p>
+  <div class="tech-interests" id="techInterests"></div>
+  </div></div>
+</section>
+<section class="shell section project-section" id="projetos"><div class="section-side"><h2 data-i="projectsTitle">Projetos e experiências</h2><p data-i="projectsSide">Alguns trabalhos, protótipos e ideias que tenho explorado fora e dentro das empresas.</p></div><div class="section-main">
+  <div class="filter" id="project-filters" aria-label="Filtrar projetos"></div>
+  <div id="project-list" class="project-list"></div>
+</div></section>
+<section class="shell section personal" id="sobre"><div class="section-side"><h2 data-i="beyondTitle">Para lá do trabalho</h2></div><div class="section-main"><p class="first-paragraph" data-i="beyondIntro">Sou pai e gosto de aprender. Interesso-me por inteligência artificial, design, tecnologia, automação, arquitetura e história. Também gosto de comédia e de gaming. Nem tudo na minha vida tem de ser um projeto.</p><p data-i="beyondMore">A liderança e os livros ocupam uma parte importante dos meus interesses. Gosto de perceber como as pessoas pensam, como se tomam decisões e como se constroem empresas. Interesso-me também pela criação de negócios, oportunidades de investimento e pela negociação internacional.</p><div class="bookshelf"><h3 data-i="booksTitle">Na minha estante</h3><p data-i="booksIntro">Alguns dos livros que tenho, entre temas como negócios, gestão, psicologia e relações pessoais.</p><div id="books" class="book-list"></div></div></div></section>
+<section class="contact" id="contacto"><div class="shell contact-content"><div><h2 data-i="contactTitle">Vamos conversar?</h2><p data-i="contactText">Se quiseres partilhar uma ideia, falar de um projeto ou simplesmente trocar impressões, envia-me uma mensagem no LinkedIn.</p></div><div class="contact-links"><a class="linkedin-contact" href="https://www.linkedin.com/in/rui-guimar%C3%A3es-5784ba88/" target="_blank" rel="noopener noreferrer" data-i="contactLink">Enviar mensagem no LinkedIn</a></div></div></section>
+</main><footer class="shell footer"><span>© 2026 Rui Guimarães</span><span>ruiguimaraes.dev</span><a href="#inicio" data-i="backTop">Voltar ao início</a></footer>
+</body></html>

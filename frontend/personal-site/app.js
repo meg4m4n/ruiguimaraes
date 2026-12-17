@@ -1,0 +1,170 @@
+"use strict";
+const pt={
+navStory:"Percurso",navBusiness:"Empresas",navTech:"Informática",navProjects:"Projetos",navPersonal:"Sobre mim",navContact:"Contacto",location:"Natural da Trofa, Portugal",role:"CEO, sócio e empreendedor",greeting:"Olá, sou o Rui.\nBem-vindo ao meu canto da internet.",statement:"Da informática à indústria. Da indústria à criação de empresas.",intro:"O meu percurso nunca se resumiu a uma única área. Comecei na informática, passei pela distribuição, pelo design e pelo desenvolvimento de produto têxtil e cheguei à gestão de uma empresa industrial. Hoje, cruzo estes mundos quase todos os dias.",readStory:"Conhecer o meu percurso",currentTitle:"Atualmente",currentLtx:"CEO e sócio",currentFog:"Fundador",currentNote:"Indústria, tecnologia e projetos entre Portugal e o Canadá.",storyTitle:"O meu percurso",storySide:"De onde venho e como cheguei aqui.",storyIntro:"Nasci na Trofa, em 1990. Aos 16 anos comecei a aventurar-me no empreendedorismo, na informática. Daí vieram a distribuição, o comércio, o design e, mais tarde, a indústria têxtil. Sempre me interessou tanto a parte técnica como o negócio por detrás dela.",storyOutro:"A ligação entre estas etapas continua presente no meu trabalho. Na indústria aprendi, por exemplo, que a qualidade de uma peça não se resume ao seu aspeto: importa perceber como se comporta ao longo do tempo, depois de várias utilizações e lavagens. É essa atenção ao que nem sempre se vê que procuro trazer também à gestão e à tecnologia.",businessTitle:"Empresas e marcas",businessSide:"As empresas em que participo e os projetos de marca que estou a desenvolver.",brandsTitle:"Marcas em desenvolvimento",techTitle:"O lado informático",techSide:"Uma área que faz parte de mim, mesmo quando estou no chão de fábrica.",techIntro:"A tecnologia permite-me testar ideias sem esperar que alguém as concretize por mim. Desenvolvo aplicações para resolver problemas que conheço de perto: produção, stocks, pagamentos, acesso a informação e coordenação de equipas.",projectsTitle:"Projetos e experiências",projectsSide:"Alguns trabalhos, protótipos e ideias que tenho explorado fora e dentro das empresas.",beyondTitle:"Para lá do trabalho",beyondIntro:"Sou pai e gosto de aprender. Interesso-me por inteligência artificial, design, tecnologia, automação, arquitetura e história. Também gosto de comédia e de gaming. Nem tudo na minha vida tem de ser um projeto.",beyondMore:"A liderança e os livros ocupam uma parte importante dos meus interesses. Gosto de perceber como as pessoas pensam, como se tomam decisões e como se constroem empresas. Interesso-me também pela criação de negócios, oportunidades de investimento e pela negociação internacional.",booksTitle:"Na minha estante",booksIntro:"Alguns dos livros que tenho, entre temas como negócios, gestão, psicologia e relações pessoais.",contactTitle:"Vamos conversar?",contactText:"Se quiseres partilhar uma ideia, falar de um projeto ou simplesmente trocar impressões, envia-me uma mensagem no LinkedIn.",contactLink:"Enviar mensagem no LinkedIn",backTop:"Voltar ao início",all:"Todos",industry:"Indústria",software:"Software",brands:"Marcas",experiments:"Experiências",
+timeline:[
+["Formação","Hardware e software","Ganhei uma bolsa de estudos para frequentar uma formação na Boavista. Concluí-a com uma das melhores médias nacionais."],
+["2007 – 2010","2Megas — Informática e Distribuição","Liderei um negócio de informática e gaming na Trofa, com assistência técnica, venda a particulares e empresas, distribuição nacional de componentes e representação de marcas."],
+["2011 – 2012","Megali7 — Informática","Fui sócio e técnico de hardware e software numa loja de informática e gaming. O meu trabalho passava pelas reparações, assistência, compras, encomendas e vendas."],
+["Primeiros projetos","Design, web design e marcas","Trabalhei em design gráfico e web design, comércio eletrónico e iniciativas empresariais como CemFiltro. A experiência de criar e vender produtos levou-me ao desenvolvimento técnico têxtil."],
+["2011 – 2016","MLM — Manuel Lopes Martins","Responsável pelo setor de corte e CAD. Trabalhei com planeamento e otimização de corte, modelação e sistemas Lectra, além da integração de ferramentas digitais no processo produtivo."],
+["Desde 2011","Lomartex — operações e desenvolvimento","Assumi responsabilidades comerciais, de desenvolvimento de produto e gestão de operações. Ao longo do meu percurso no têxtil, contribuí para o desenvolvimento de mais de 500 marcas de vestuário, desde a conceção até à produção."],
+["2019","Rodris — 3PL","Como diretor de operações, desenvolvi soluções para logística de relógios, malas e vestuário, da armazenagem à expedição. Criei também software de gestão e integração com Shopify."],
+["Janeiro de 2026","AS Engenharia e Construções","Desenvolvimento de negócio e consultoria, sobretudo ligados à área imobiliária, oportunidades comerciais, planeamento e melhoria de processos."],
+["Setembro de 2026","CEO e sócio da Lomartex","Depois de exercer funções de direção comercial e operacional, assumi a direção executiva. O trabalho passa pela expansão industrial, novas instalações, tecnologia, desenvolvimento de equipas e negócio internacional."],
+["2026","FOGMO","Criei a FoggyMorning Unipessoal, Lda., para desenvolver soluções de gestão, tecnologia, IA e automação, bem como importação de equipamento industrial, incluindo máquinas CNC."]
+],
+companies:[
+["lomartex","Lomartex","CEO e sócio","Empresa portuguesa de desenvolvimento e produção de vestuário técnico e desportivo. A minha função combina gestão, desenvolvimento de negócio, operações industriais e evolução dos sistemas internos.","https://www.lomartex.pt/","Visitar Lomartex"],
+["fogmo","FOGMO","Fundador e sócio único · FoggyMorning Unipessoal, Lda.","Consultoria informática, inteligência artificial, desenvolvimento de software, organização industrial e comercial e importação de máquinas CNC.","",""],
+["gr","Gary Raulino, Lda.","Sócio e gerente","Participação empresarial em Portugal, ligada a projetos e negócios com conexão ao Canadá.","",""],
+["aparencia","AS Engenharia e Construções","Sócio e consultor · Aparência Seleta, Lda.","Mantenho uma participação na empresa e atuo como consultor, sobretudo na vertente imobiliária e menos na atividade de construção.","",""]
+],
+brandItems:[
+["JUNTOS","Futebol & teamwear","Vestuário e equipamento para clubes e equipas, com foco em personalização e reposições."],
+["MORK","Workwear","Desenvolvimento de uma marca de vestuário profissional com atenção à funcionalidade e ao design."],
+["CITRUUS","Desporto","Projeto de marca para running e desportos de raquete, incluindo padel e pickleball."]
+],
+techItems:[
+["Software empresarial","ERP, CRM, portais e aplicações à medida."],
+["Inteligência artificial","Automação, agentes e ferramentas de apoio ao trabalho."],
+["Infraestrutura","Docker, servidores, redes e serviços self-hosted."],
+["Eletrónica e automação","Sensores, ESP32, Home Assistant e protótipos físicos."]
+],
+projects:[
+["GotParts One","software","Projeto no Canadá para digitalizar a operação comercial e logística de uma empresa de distribuição de peças: catálogo, encomendas, inventário, portal e integração com sistemas empresariais."],
+["Lomartex — produção digital","industry","Desenvolvimento de ferramentas de planeamento, corte, etiquetas, packing lists e conversores, além de um portal de clientes ligado a encomendas, projetos e sistemas ERP, CRM e MRP."],
+["Rodris — logística 3PL","software","Software de gestão de inventário, encomendas e seguimento de envios, integrado com Shopify para apoiar a operação logística."],
+["JUNTOS — plataforma de clubes","brands","Exploração de um sistema que liga pedidos de clubes, planeamento de encomendas, produção e reposições."],
+["RUPA","brands","Projeto de mobiliário contemporâneo em fase de desenvolvimento, envolvendo catálogo, produto e experiência digital."],
+["Ror-Duct","experiments","Projeto em desenvolvimento."],
+["HICA","software","Plataforma digital em desenvolvimento na área da saúde e dos cuidados, a pensar na ligação entre utentes e profissionais."],
+["ESCOLA","software","Jogo educativo em desenvolvimento para alunos do primeiro ciclo, centrado na aprendizagem através do jogo."],
+["Importação de máquinas CNC","industry","Importação de máquinas CNC através da FOGMO."],
+["CuidaJá","software","Projeto de aplicação para a organização de serviços de cuidados domiciliários."],
+["Hospital Inventário","software","Exploração de uma solução de inventário e reconciliação de equipamentos e materiais por códigos de barras e QR."],
+["PaySwipe","software","Experiência de interface para acompanhar e organizar pagamentos."],
+["Scrosoppi — gestão de clubes","software","Projeto digital para gestão de operações e necessidades de clubes desportivos."],
+["ASCONTRUCAO","software","Exploração de ferramentas digitais para organização e acompanhamento de projetos de construção."],
+["TugaBid","experiments","Projeto de software experimental, parte do meu percurso de exploração de produtos digitais."],
+["Casa inteligente","experiments","Exploração de sistemas de automação doméstica e monitorização de consumos através de Home Assistant."],
+["Fita métrica inteligente","industry","Conceito de um dispositivo que envia medições de peças têxteis para um sistema digital, com o objetivo de simplificar a recolha de dados."]
+]};
+const en={
+navStory:"My story",navBusiness:"Businesses",navTech:"Technology",navProjects:"Projects",navPersonal:"About me",navContact:"Contact",location:"Born in Trofa, Portugal",role:"CEO, shareholder and entrepreneur",greeting:"Hi, I'm Rui.\nWelcome to my corner of the internet.",statement:"From IT to manufacturing. From manufacturing to building businesses.",intro:"My career has never been confined to a single field. I started in IT, worked in distribution, moved into design and textile product development, and went on to lead an industrial business. Today, those worlds overlap almost every day.",readStory:"Read my story",currentTitle:"Currently",currentLtx:"CEO and shareholder",currentFog:"Founder",currentNote:"Industry, technology and projects across Portugal and Canada.",storyTitle:"My story",storySide:"Where I come from and how I got here.",storyIntro:"I was born in Trofa in 1990. At sixteen I started exploring entrepreneurship in IT. That led me into distribution, retail and design, and eventually into the textile industry. I have always cared as much about the technical side as the business behind it.",storyOutro:"These stages remain connected in my day-to-day work. Manufacturing taught me, for example, that garment quality goes beyond appearance: what matters is how it performs over time, after repeated use and washing. I try to bring the same attention to less visible details into management and technology.",businessTitle:"Businesses and brands",businessSide:"The companies I am involved in and the brands I am developing.",brandsTitle:"Brands in development",techTitle:"My technology side",techSide:"A part of who I am, even when I am on the factory floor.",techIntro:"Technology lets me test ideas instead of waiting for someone else to make them happen. I build applications around problems I know first-hand: production, inventory, payments, access to information and team coordination.",projectsTitle:"Projects and experiments",projectsSide:"Selected work, prototypes and ideas I have explored both inside and outside my businesses.",beyondTitle:"Beyond work",beyondIntro:"I am a father and I enjoy learning. My interests range from AI, design, technology and automation to architecture and history. I also enjoy comedy and gaming. Not everything in my life needs to be a project.",beyondMore:"Leadership and books are important interests of mine. I like understanding how people think, how decisions are made and how businesses are built. I am also interested in new ventures, investment opportunities and international negotiation.",booksTitle:"On my bookshelf",booksIntro:"Some of the books I own, spanning business, management, psychology and personal relationships.",contactTitle:"Let's talk.",contactText:"If you want to share an idea, talk about a project or simply exchange thoughts, send me a message on LinkedIn.",contactLink:"Connect on LinkedIn",backTop:"Back to top",all:"All",industry:"Industry",software:"Software",brands:"Brands",experiments:"Experiments",
+timeline:[
+["Education","Hardware and software","I earned a scholarship to attend a training programme in Boavista, completing it with one of the highest grade averages in Portugal."],
+["2007 – 2010","2Megas — IT and distribution","I led an IT and gaming business in Trofa, providing technical support, retail and B2B sales, national distribution of components and brand representation."],
+["2011 – 2012","Megali7 — IT","I was a shareholder and hardware and software technician in an IT and gaming store, handling repairs, technical support, procurement, orders and sales."],
+["Early projects","Design, web design and brands","I worked across graphic and web design, e-commerce and business initiatives such as CemFiltro. Creating and selling products led me into technical textile development."],
+["2011 – 2016","MLM — Manuel Lopes Martins","I managed cutting and CAD operations, working on cutting optimisation, pattern engineering and Lectra systems, and integrating digital tools into production."],
+["Since 2011","Lomartex — operations and development","I took on commercial, product development and operational management responsibilities. During my textile career, I have contributed to the development of more than 500 apparel brands, from concept to production."],
+["2019","Rodris — 3PL","As operations director, I developed logistics solutions for watches, bags and apparel, from storage to shipping. I also built management software integrated with Shopify."],
+["January 2026","AS Engenharia e Construções","Business development and consulting, with a focus on real estate, commercial opportunities, planning and process improvement."],
+["September 2026","CEO and shareholder at Lomartex","After working in commercial and operational leadership, I became chief executive. My work spans industrial expansion, new manufacturing facilities, technology, team development and international business."],
+["2026","FOGMO","I founded FoggyMorning Unipessoal, Lda. to develop management, technology, AI and automation solutions, and import industrial equipment including CNC machinery."]
+],
+companies:[
+["lomartex","Lomartex","CEO and shareholder","A Portuguese company developing and manufacturing technical sports apparel. My role covers management, business development, manufacturing operations and the evolution of internal systems.","https://www.lomartex.pt/","Visit Lomartex"],
+["fogmo","FOGMO","Founder and sole shareholder · FoggyMorning Unipessoal, Lda.","IT consulting, artificial intelligence, software development, industrial and commercial organisation, and CNC machinery imports.","",""],
+["gr","Gary Raulino, Lda.","Shareholder and managing director","A business involvement in Portugal, connected to projects and interests in Canada.","",""],
+["aparencia","AS Engenharia e Construções","Shareholder and consultant · Aparência Seleta, Lda.","I hold an interest in the company and act as a consultant, primarily on its real estate activities rather than construction.","",""]
+],
+brandItems:[
+["JUNTOS","Football & teamwear","Apparel and equipment for clubs and teams, with a focus on customisation and repeat orders."],
+["MORK","Workwear","Development of a professional apparel brand focused on function and design."],
+["CITRUUS","Sport","Brand concept for running and racket sports, including padel and pickleball."]
+],
+techItems:[
+["Business software","ERP, CRM, portals and bespoke applications."],
+["Artificial intelligence","Automation, agents and tools to support work."],
+["Infrastructure","Docker, servers, networks and self-hosted services."],
+["Electronics and automation","Sensors, ESP32, Home Assistant and physical prototypes."]
+],
+projects:[
+["GotParts One","software","A Canadian project to digitise commercial and logistics operations at a parts distributor, covering catalogue, orders, stock, customer portal and business systems integration."],
+["Lomartex — digital production","industry","Development of planning, cutting, labelling, packing list and conversion tools, as well as a customer portal connected to orders, projects and ERP, CRM and MRP systems."],
+["Rodris — 3PL logistics","software","Inventory, order and shipment tracking software integrated with Shopify to support logistics operations."],
+["JUNTOS — club platform","brands","Exploring a system that connects club requests, order planning, production and replenishment."],
+["RUPA","brands","A contemporary furniture project in development, covering catalogue, product and digital experience."],
+["Ror-Duct","experiments","Project in development."],
+["HICA","software","Digital platform in development in the health and care sector, bringing patients and professionals into focus."],
+["ESCOLA","software","Educational game in development for primary-school pupils, focusing on learning through play."],
+["CNC machinery imports","industry","Importing CNC machinery through FOGMO."],
+["CuidaJá","software","An application project for organising home care services."],
+["Hospital Inventory","software","Exploring equipment and materials inventory and reconciliation using barcodes and QR codes."],
+["PaySwipe","software","An interface experiment for tracking and organising payments."],
+["Scrosoppi — club management","software","A digital project for sports club operations and management."],
+["ASCONTRUCAO","software","Exploring digital tools for organising and tracking construction projects."],
+["TugaBid","experiments","An experimental software project, part of my exploration of digital products."],
+["Smart home","experiments","Exploring home automation and energy monitoring using Home Assistant."],
+["Smart measuring tape","industry","A device concept to send garment measurements to a digital system and simplify data collection."]
+]};
+let lang="pt",category="all";
+const translations={pt,en};
+const books={
+pt:[
+["Negócios, estratégia e marcas",[
+["A Meta","Eliyahu M. Goldratt e Jeff Cox"],
+["De Zero a Um","Peter Thiel e Blake Masters"],
+["Brand Sense","Martin Lindstrom"],
+["Primeiro Pergunte Porquê","Simon Sinek"],
+["Não Basta Ser Bom, É Preciso Querer Ser Bom","Paul Arden"]]],
+["Finanças e investimento",[
+["Pai Rico, Pai Pobre","Robert Kiyosaki"],
+["Pense e Fique Rico","Napoleon Hill"],
+["Os Segredos da Mente Milionária","T. Harv Eker"],
+["Do Mil ao Milhão","Tiago Nigro"],
+["O Rei dos Dividendos","Luiz Barsi Filho"],
+["O Homem Mais Rico da Babilónia","George S. Clason"]]],
+["Liderança e comportamento",[
+["Como Fazer Amigos e Influenciar Pessoas","Dale Carnegie"],
+["Rodeado de Idiotas","Thomas Erikson"],
+["A Arte Subtil de Saber Dizer Que Se F*da","Mark Manson"],
+["O Monge e o Executivo","James C. Hunter"],
+["Disse-me um Velho Marinheiro","André Fontes"]]],
+["Histórias e biografias",[
+["Correr para Vencer","Phil Knight"],
+["Génios dos Negócios — Bill Gates","Robert Heller"]]]
+],
+en:[
+["Business, strategy and brands",[
+["The Goal","Eliyahu M. Goldratt and Jeff Cox"],
+["Zero to One","Peter Thiel and Blake Masters"],
+["Brand Sense","Martin Lindstrom"],
+["Start with Why","Simon Sinek"],
+["It's Not How Good You Are, It's How Good You Want to Be","Paul Arden"]]],
+["Finance and investment",[
+["Rich Dad Poor Dad","Robert Kiyosaki"],
+["Think and Grow Rich","Napoleon Hill"],
+["Secrets of the Millionaire Mind","T. Harv Eker"],
+["Do Mil ao Milhão","Tiago Nigro"],
+["O Rei dos Dividendos","Luiz Barsi Filho"],
+["The Richest Man in Babylon","George S. Clason"]]],
+["Leadership and behaviour",[
+["How to Win Friends and Influence People","Dale Carnegie"],
+["Surrounded by Idiots","Thomas Erikson"],
+["The Subtle Art of Not Giving a F*ck","Mark Manson"],
+["The Servant","James C. Hunter"],
+["Disse-me um Velho Marinheiro","André Fontes"]]],
+["Stories and biographies",[
+["Shoe Dog","Phil Knight"],
+["Business Masterminds — Bill Gates","Robert Heller"]]]
+]};
+function node(tag,cls,value){const e=document.createElement(tag);if(cls)e.className=cls;if(value!==undefined)e.textContent=value;return e}
+function fill(id,items,make){document.getElementById(id).replaceChildren(...items.map(make))}
+function render(){
+  const t=translations[lang];document.documentElement.lang=lang==="pt"?"pt-PT":"en";document.title=lang==="pt"?"Rui Guimarães — Percurso, empresas e projetos":"Rui Guimarães — Story, businesses and projects";
+  document.querySelectorAll("[data-i]").forEach(el=>{el.textContent=t[el.dataset.i];if(el.dataset.i==="greeting")el.style.whiteSpace="pre-line"});
+  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
+  document.querySelector("nav").setAttribute("aria-label",lang==="pt"?"Navegação principal":"Main navigation");document.querySelector(".skip").textContent=lang==="pt"?"Saltar para o conteúdo":"Skip to content";
+  fill("timeline",t.timeline,([when,title,desc])=>{let e=node("div","chapter"),d=node("div");d.append(node("h3",null,title),node("p",null,desc));e.append(node("div","when",when),d);return e});
+  fill("companies",t.companies,([id,name,position,desc,url,label],i)=>{let e=node("article","company"+(!i?" primary":""));e.id=id;let a=node("div"),b=node("div");a.append(node("h3",null,name),node("p","position",position));b.append(node("p",null,desc));if(url){let l=node("a","text-link",label);l.href=url;l.target="_blank";l.rel="noopener noreferrer";b.append(l)}e.append(a,b);return e});
+  fill("brands",t.brandItems,([name,title,desc])=>{let e=node("article","brand");e.dataset.name=name;let a=node("div","brand-label",name),b=node("div");b.append(node("h4",null,title),node("p",null,desc));e.append(a,b);return e});
+  fill("techInterests",t.techItems,([name,desc])=>{let e=node("div","tech-item",name);e.append(node("small",null,desc));return e});
+  fill("books",books[lang],([category,entries])=>{const group=node("section","book-group");group.append(node("h4","book-group-title",category));entries.forEach(([title,author])=>{const e=node("div","book");e.append(node("span","book-title",title),node("span","book-author",author));group.append(e)});return group});
+  renderProjects();
+}
+function renderProjects(){const t=translations[lang];document.getElementById("project-filters").setAttribute("aria-label",lang==="pt"?"Filtrar projetos":"Filter projects");fill("project-filters",["all","industry","software","brands","experiments"],k=>{let b=node("button",null,t[k]);b.type="button";b.setAttribute("aria-pressed",String(category===k));b.onclick=()=>{category=k;renderProjects();const next=[...document.querySelectorAll("#project-filters button")].find(x=>x.textContent===t[k]);next?.focus()};return b});fill("project-list",t.projects.filter(p=>category==="all"||p[1]===category),([name,cat,desc])=>{let e=node("details","project"),s=node("summary"),symbol=node("span","project-symbol","+");symbol.setAttribute("aria-hidden","true");s.append(node("span","project-name",name),node("span","project-cat",t[cat]),symbol);e.append(s,node("p","project-description",desc));return e})}
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lang;try{localStorage.setItem("rui-lang",lang)}catch{}render()}));
+try{if(localStorage.getItem("rui-lang")==="en")lang="en"}catch{}
+render();
